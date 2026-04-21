@@ -1,0 +1,9 @@
+{
+  "sample_id": "case_005",
+  "edit_type": "object_replace",
+  "benchmark_split": "core",
+  "prompt_before": "cup of black coffee on desk",
+  "prompt_after": "cup of black tea on desk",
+  "seed": 2030,
+  "notes": ""
+}

@@ -1,0 +1,15 @@
+{
+  "sample_id": "case_006",
+  "edit_type": "object_replace",
+  "prompt_before": "small purple flower in the grass",
+  "prompt_after": "small purple mushroom in the grass",
+  "radius": 8,
+  "ssim_boundary": 0.6998859256663323,
+  "color_diff_boundary": 13.596992492675781,
+  "grad_diff_boundary": 3.4866750240325928,
+  "boundary_score": 17.38378159104204,
+  "ssim_irrelevant": 0.7932842384385506,
+  "mse_irrelevant": 566.3556518554688,
+  "irrelevant_score": 566.5623676170302,
+  "spillover_pattern": "mixed"
+}

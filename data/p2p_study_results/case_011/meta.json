@@ -1,0 +1,9 @@
+{
+  "sample_id": "case_011",
+  "edit_type": "boundary_sensitive",
+  "benchmark_split": "core",
+  "prompt_before": "woman with long blonde hair",
+  "prompt_after": "woman with short blonde hair",
+  "seed": 2036,
+  "notes": ""
+}

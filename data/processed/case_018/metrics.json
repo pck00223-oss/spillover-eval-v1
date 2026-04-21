@@ -1,0 +1,15 @@
+{
+  "sample_id": "case_018",
+  "edit_type": "global_context",
+  "prompt_before": "city skyline during the bright day",
+  "prompt_after": "city skyline during the dark night",
+  "radius": 8,
+  "ssim_boundary": 0.6672224796680465,
+  "color_diff_boundary": 22.498069763183594,
+  "grad_diff_boundary": 6.563263416290283,
+  "boundary_score": 29.39411069980583,
+  "ssim_irrelevant": 0.8433866507365646,
+  "mse_irrelevant": 3767.067626953125,
+  "irrelevant_score": 3767.2242403023884,
+  "spillover_pattern": "mixed"
+}

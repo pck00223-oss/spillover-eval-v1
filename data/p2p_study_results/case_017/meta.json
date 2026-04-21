@@ -1,0 +1,9 @@
+{
+  "sample_id": "case_017",
+  "edit_type": "global_context",
+  "benchmark_split": "stress",
+  "prompt_before": "hiker walking in a dense forest",
+  "prompt_after": "hiker walking in a vast desert",
+  "seed": 2042,
+  "notes": ""
+}

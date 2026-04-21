@@ -1,0 +1,9 @@
+{
+  "sample_id": "case_009",
+  "edit_type": "boundary_sensitive",
+  "benchmark_split": "core",
+  "prompt_before": "a fluffy teddy bear",
+  "prompt_after": "a smooth ceramic bear",
+  "seed": 2034,
+  "notes": ""
+}

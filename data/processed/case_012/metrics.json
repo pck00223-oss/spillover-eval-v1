@@ -1,0 +1,15 @@
+{
+  "sample_id": "case_012",
+  "edit_type": "boundary_sensitive",
+  "prompt_before": "a narrow glass flower vase",
+  "prompt_after": "a wide round glass vase",
+  "radius": 8,
+  "ssim_boundary": 0.8479931154973908,
+  "color_diff_boundary": 8.331921577453613,
+  "grad_diff_boundary": 2.985227108001709,
+  "boundary_score": 11.469155569957932,
+  "ssim_irrelevant": 0.9124426522379914,
+  "mse_irrelevant": 108.96415710449219,
+  "irrelevant_score": 109.0517144522542,
+  "spillover_pattern": "mixed"
+}

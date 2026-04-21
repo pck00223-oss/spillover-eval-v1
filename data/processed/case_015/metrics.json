@@ -1,0 +1,15 @@
+{
+  "sample_id": "case_015",
+  "edit_type": "boundary_sensitive",
+  "prompt_before": "a closed wooden treasure box",
+  "prompt_after": "an opened wooden treasure box",
+  "radius": 8,
+  "ssim_boundary": 0.7661587237583651,
+  "color_diff_boundary": 14.357752799987793,
+  "grad_diff_boundary": 4.6127824783325195,
+  "boundary_score": 19.204376554561946,
+  "ssim_irrelevant": 0.9146939853967843,
+  "mse_irrelevant": 114.24500274658203,
+  "irrelevant_score": 114.33030876118525,
+  "spillover_pattern": "mixed"
+}

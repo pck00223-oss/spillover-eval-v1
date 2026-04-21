@@ -1,0 +1,9 @@
+{
+  "sample_id": "case_018",
+  "edit_type": "global_context",
+  "benchmark_split": "stress",
+  "prompt_before": "city skyline during the bright day",
+  "prompt_after": "city skyline during the dark night",
+  "seed": 2043,
+  "notes": ""
+}

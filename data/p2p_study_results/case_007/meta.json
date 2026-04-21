@@ -1,0 +1,9 @@
+{
+  "sample_id": "case_007",
+  "edit_type": "object_replace",
+  "benchmark_split": "core",
+  "prompt_before": "man reading an old paper book",
+  "prompt_after": "man using an old laptop computer",
+  "seed": 2032,
+  "notes": ""
+}

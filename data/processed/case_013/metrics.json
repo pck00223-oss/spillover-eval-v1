@@ -1,0 +1,15 @@
+{
+  "sample_id": "case_013",
+  "edit_type": "boundary_sensitive",
+  "prompt_before": "cat sitting on a white cloud",
+  "prompt_after": "cat with small angel wings cloud",
+  "radius": 8,
+  "ssim_boundary": 0.7794839491463443,
+  "color_diff_boundary": 8.328465461730957,
+  "grad_diff_boundary": 2.8058512210845947,
+  "boundary_score": 11.354832733669207,
+  "ssim_irrelevant": 0.8067719010327695,
+  "mse_irrelevant": 110.05469512939453,
+  "irrelevant_score": 110.24792322836176,
+  "spillover_pattern": "mixed"
+}

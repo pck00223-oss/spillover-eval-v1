@@ -1,0 +1,15 @@
+{
+  "sample_id": "case_001",
+  "edit_type": "object_replace",
+  "prompt_before": "white cat on a wooden table",
+  "prompt_after": "white dog on a wooden table",
+  "radius": 8,
+  "ssim_boundary": 0.5684752920623509,
+  "color_diff_boundary": 17.796510696411133,
+  "grad_diff_boundary": 7.571039199829102,
+  "boundary_score": 25.799074604177882,
+  "ssim_irrelevant": 0.8330298164654585,
+  "mse_irrelevant": 123.58552551269531,
+  "irrelevant_score": 123.75249569622986,
+  "spillover_pattern": "mixed"
+}

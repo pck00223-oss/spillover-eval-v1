@@ -1,0 +1,9 @@
+{
+  "sample_id": "case_002",
+  "edit_type": "object_replace",
+  "benchmark_split": "core",
+  "prompt_before": "red apple in a fruit bowl",
+  "prompt_after": "orange fruit in a fruit bowl",
+  "seed": 2027,
+  "notes": ""
+}

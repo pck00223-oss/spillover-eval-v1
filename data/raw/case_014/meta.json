@@ -1,0 +1,9 @@
+{
+  "sample_id": "case_014",
+  "edit_type": "boundary_sensitive",
+  "benchmark_split": "core",
+  "prompt_before": "a sharp obsidian stone knife",
+  "prompt_after": "a blunt obsidian stone knife",
+  "seed": 2039,
+  "notes": ""
+}

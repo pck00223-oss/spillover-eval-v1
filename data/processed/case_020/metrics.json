@@ -1,0 +1,15 @@
+{
+  "sample_id": "case_020",
+  "edit_type": "global_context",
+  "prompt_before": "couple relaxing on a sandy beach",
+  "prompt_after": "couple relaxing on a snowy beach",
+  "radius": 8,
+  "ssim_boundary": 0.5886799253336211,
+  "color_diff_boundary": 20.435701370239258,
+  "grad_diff_boundary": 5.658013820648193,
+  "boundary_score": 26.50503526555383,
+  "ssim_irrelevant": 0.7574559707624399,
+  "mse_irrelevant": 497.38348388671875,
+  "irrelevant_score": 497.6260279159563,
+  "spillover_pattern": "mixed"
+}

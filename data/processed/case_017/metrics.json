@@ -1,0 +1,15 @@
+{
+  "sample_id": "case_017",
+  "edit_type": "global_context",
+  "prompt_before": "hiker walking in a dense forest",
+  "prompt_after": "hiker walking in a vast desert",
+  "radius": 8,
+  "ssim_boundary": 0.5246355994150679,
+  "color_diff_boundary": 23.130786895751953,
+  "grad_diff_boundary": 11.125947952270508,
+  "boundary_score": 34.7320992486074,
+  "ssim_irrelevant": 0.5599135861595967,
+  "mse_irrelevant": 1365.4610595703125,
+  "irrelevant_score": 1365.901145984153,
+  "spillover_pattern": "mixed"
+}

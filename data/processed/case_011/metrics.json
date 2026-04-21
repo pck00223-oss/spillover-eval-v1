@@ -1,0 +1,15 @@
+{
+  "sample_id": "case_011",
+  "edit_type": "boundary_sensitive",
+  "prompt_before": "woman with long blonde hair",
+  "prompt_after": "woman with short blonde hair",
+  "radius": 8,
+  "ssim_boundary": 0.8554773493234175,
+  "color_diff_boundary": 8.049734115600586,
+  "grad_diff_boundary": 3.609157085418701,
+  "boundary_score": 11.80341385169587,
+  "ssim_irrelevant": 0.9479807127471463,
+  "mse_irrelevant": 51.54072570800781,
+  "irrelevant_score": 51.59274499526067,
+  "spillover_pattern": "mixed"
+}

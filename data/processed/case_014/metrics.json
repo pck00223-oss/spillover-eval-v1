@@ -1,0 +1,15 @@
+{
+  "sample_id": "case_014",
+  "edit_type": "boundary_sensitive",
+  "prompt_before": "a sharp obsidian stone knife",
+  "prompt_after": "a blunt obsidian stone knife",
+  "radius": 8,
+  "ssim_boundary": 0.9049327883018068,
+  "color_diff_boundary": 5.426144123077393,
+  "grad_diff_boundary": 2.2451937198638916,
+  "boundary_score": 7.766405054639478,
+  "ssim_irrelevant": 0.9665220968796094,
+  "mse_irrelevant": 12.927590370178223,
+  "irrelevant_score": 12.961068273298613,
+  "spillover_pattern": "none"
+}

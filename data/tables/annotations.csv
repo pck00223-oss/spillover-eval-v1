@@ -1,0 +1,7 @@
+﻿sample_id,target_success,spatial_distribution,manual_spillover_pattern,notes
+case_001,success,boundary_dominant,boundary,object changed successfully; mild edge spillover visible
+case_003,partial,boundary_dominant,boundary,target object changed but geometry drift is large; spillover mainly near contour
+case_005,partial,none,none,beverage change is subtle; no clear non-target spillover
+case_008,success,boundary_dominant,boundary,main food object changed; mild local edge spillover
+case_009,success,boundary_dominant,boundary,object changed successfully; contour spillover visible near teddy boundary
+case_014,partial,none,none,change is localized near knife tip; no clear non-target spillover

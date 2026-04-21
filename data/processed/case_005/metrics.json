@@ -1,0 +1,15 @@
+{
+  "sample_id": "case_005",
+  "edit_type": "object_replace",
+  "prompt_before": "cup of black coffee on desk",
+  "prompt_after": "cup of black tea on desk",
+  "radius": 8,
+  "ssim_boundary": 0.856332055458407,
+  "color_diff_boundary": 8.264335632324219,
+  "grad_diff_boundary": 2.29158353805542,
+  "boundary_score": 10.699587114921231,
+  "ssim_irrelevant": 0.8378150223403646,
+  "mse_irrelevant": 36.911224365234375,
+  "irrelevant_score": 37.07340934289401,
+  "spillover_pattern": "mixed"
+}

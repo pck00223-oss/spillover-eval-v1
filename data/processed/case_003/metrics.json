@@ -1,0 +1,15 @@
+{
+  "sample_id": "case_003",
+  "edit_type": "object_replace",
+  "prompt_before": "blue sports car on a highway",
+  "prompt_after": "blue sports truck on a highway",
+  "radius": 8,
+  "ssim_boundary": 0.33066196924118313,
+  "color_diff_boundary": 47.352256774902344,
+  "grad_diff_boundary": 8.770343780517578,
+  "boundary_score": 56.79193858617874,
+  "ssim_irrelevant": 0.7484771426141179,
+  "mse_irrelevant": 705.6134033203125,
+  "irrelevant_score": 705.8649261776984,
+  "spillover_pattern": "mixed"
+}

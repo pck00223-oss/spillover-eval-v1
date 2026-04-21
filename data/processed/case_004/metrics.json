@@ -1,0 +1,15 @@
+{
+  "sample_id": "case_004",
+  "edit_type": "object_replace",
+  "prompt_before": "painting of a woman with smile",
+  "prompt_after": "sculpture of a woman with smile",
+  "radius": 8,
+  "ssim_boundary": 0.4962412005981045,
+  "color_diff_boundary": 15.361956596374512,
+  "grad_diff_boundary": 4.614731311798096,
+  "boundary_score": 20.4804467075745,
+  "ssim_irrelevant": 0.4132416536394981,
+  "mse_irrelevant": 559.751953125,
+  "irrelevant_score": 560.3387114713605,
+  "spillover_pattern": "mixed"
+}

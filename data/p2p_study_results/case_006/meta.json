@@ -1,0 +1,9 @@
+{
+  "sample_id": "case_006",
+  "edit_type": "object_replace",
+  "benchmark_split": "core",
+  "prompt_before": "small purple flower in the grass",
+  "prompt_after": "small purple mushroom in the grass",
+  "seed": 2031,
+  "notes": ""
+}

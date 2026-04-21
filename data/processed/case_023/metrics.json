@@ -1,0 +1,15 @@
+{
+  "sample_id": "case_023",
+  "edit_type": "global_context",
+  "prompt_before": "flat green field with no mountain",
+  "prompt_after": "flat green field with snowy mountain",
+  "radius": 8,
+  "ssim_boundary": 0.8739981451917088,
+  "color_diff_boundary": 6.803729057312012,
+  "grad_diff_boundary": 1.9773787260055542,
+  "boundary_score": 8.907109638125856,
+  "ssim_irrelevant": 0.8674765598400325,
+  "mse_irrelevant": 54.10044860839844,
+  "irrelevant_score": 54.2329720485584,
+  "spillover_pattern": "global_tone"
+}

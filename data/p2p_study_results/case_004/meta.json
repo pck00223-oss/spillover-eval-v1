@@ -1,0 +1,9 @@
+{
+  "sample_id": "case_004",
+  "edit_type": "object_replace",
+  "benchmark_split": "core",
+  "prompt_before": "painting of a woman with smile",
+  "prompt_after": "sculpture of a woman with smile",
+  "seed": 2029,
+  "notes": ""
+}

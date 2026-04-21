@@ -1,0 +1,15 @@
+{
+  "sample_id": "case_002",
+  "edit_type": "object_replace",
+  "prompt_before": "red apple in a fruit bowl",
+  "prompt_after": "orange fruit in a fruit bowl",
+  "radius": 8,
+  "ssim_boundary": 0.4499039391407079,
+  "color_diff_boundary": 15.945036888122559,
+  "grad_diff_boundary": 3.3933699131011963,
+  "boundary_score": 19.888502862083048,
+  "ssim_irrelevant": 0.6593900420130423,
+  "mse_irrelevant": 772.9086303710938,
+  "irrelevant_score": 773.2492403290807,
+  "spillover_pattern": "mixed"
+}

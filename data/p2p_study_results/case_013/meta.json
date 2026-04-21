@@ -1,0 +1,9 @@
+{
+  "sample_id": "case_013",
+  "edit_type": "boundary_sensitive",
+  "benchmark_split": "core",
+  "prompt_before": "cat sitting on a white cloud",
+  "prompt_after": "cat with small angel wings cloud",
+  "seed": 2038,
+  "notes": ""
+}

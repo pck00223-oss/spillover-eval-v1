@@ -1,0 +1,9 @@
+{
+  "sample_id": "case_015",
+  "edit_type": "boundary_sensitive",
+  "benchmark_split": "core",
+  "prompt_before": "a closed wooden treasure box",
+  "prompt_after": "an opened wooden treasure box",
+  "seed": 2040,
+  "notes": ""
+}

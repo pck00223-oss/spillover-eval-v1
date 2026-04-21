@@ -1,0 +1,15 @@
+{
+  "sample_id": "case_024",
+  "edit_type": "global_context",
+  "prompt_before": "a modern glass office building",
+  "prompt_after": "a modern marble office building",
+  "radius": 8,
+  "ssim_boundary": 0.8036449506916536,
+  "color_diff_boundary": 13.510869979858398,
+  "grad_diff_boundary": 5.476616859436035,
+  "boundary_score": 19.183841888602778,
+  "ssim_irrelevant": 0.8803646069154488,
+  "mse_irrelevant": 236.444091796875,
+  "irrelevant_score": 236.56372718995956,
+  "spillover_pattern": "mixed"
+}

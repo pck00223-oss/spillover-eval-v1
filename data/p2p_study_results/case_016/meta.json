@@ -1,0 +1,9 @@
+{
+  "sample_id": "case_016",
+  "edit_type": "boundary_sensitive",
+  "benchmark_split": "core",
+  "prompt_before": "photo of librarian wearing no glasses",
+  "prompt_after": "photo of librarian wearing round glasses",
+  "seed": 2041,
+  "notes": ""
+}

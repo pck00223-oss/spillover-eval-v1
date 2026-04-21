@@ -1,0 +1,8 @@
+{
+  "sample_id": "case_001",
+  "edit_type": "color_replace",
+  "prompt_before": "a blue cat",
+  "prompt_after": "a red cat",
+  "seed": 123,
+  "notes": ""
+}

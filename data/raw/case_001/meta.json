@@ -1,0 +1,9 @@
+{
+  "sample_id": "case_001",
+  "edit_type": "object_replace",
+  "benchmark_split": "core",
+  "prompt_before": "white cat on a wooden table",
+  "prompt_after": "white dog on a wooden table",
+  "seed": 2026,
+  "notes": ""
+}

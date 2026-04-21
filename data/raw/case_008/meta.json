@@ -1,0 +1,9 @@
+{
+  "sample_id": "case_008",
+  "edit_type": "object_replace",
+  "benchmark_split": "core",
+  "prompt_before": "juicy hamburger with some french fries",
+  "prompt_after": "juicy hotdog with some french fries",
+  "seed": 2033,
+  "notes": ""
+}

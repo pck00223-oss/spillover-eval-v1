@@ -1,0 +1,9 @@
+{
+  "sample_id": "case_019",
+  "edit_type": "global_context",
+  "benchmark_split": "stress",
+  "prompt_before": "lone tree on clear blue sky",
+  "prompt_after": "lone tree on cloudy blue sky",
+  "seed": 2044,
+  "notes": ""
+}

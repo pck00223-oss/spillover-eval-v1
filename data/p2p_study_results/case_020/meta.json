@@ -1,0 +1,9 @@
+{
+  "sample_id": "case_020",
+  "edit_type": "global_context",
+  "benchmark_split": "stress",
+  "prompt_before": "couple relaxing on a sandy beach",
+  "prompt_after": "couple relaxing on a snowy beach",
+  "seed": 2045,
+  "notes": ""
+}

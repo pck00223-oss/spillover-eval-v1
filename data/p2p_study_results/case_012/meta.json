@@ -1,0 +1,9 @@
+{
+  "sample_id": "case_012",
+  "edit_type": "boundary_sensitive",
+  "benchmark_split": "core",
+  "prompt_before": "a narrow glass flower vase",
+  "prompt_after": "a wide round glass vase",
+  "seed": 2037,
+  "notes": ""
+}

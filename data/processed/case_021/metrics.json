@@ -1,0 +1,15 @@
+{
+  "sample_id": "case_021",
+  "edit_type": "global_context",
+  "prompt_before": "astronaut walking in a city street",
+  "prompt_after": "astronaut walking on the moon surface",
+  "radius": 8,
+  "ssim_boundary": 0.3209163183547903,
+  "color_diff_boundary": 33.40739059448242,
+  "grad_diff_boundary": 13.147818565368652,
+  "boundary_score": 47.234292841496284,
+  "ssim_irrelevant": 0.2867998330558767,
+  "mse_irrelevant": 2254.492431640625,
+  "irrelevant_score": 2255.2056318075693,
+  "spillover_pattern": "mixed"
+}

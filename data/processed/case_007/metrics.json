@@ -1,0 +1,15 @@
+{
+  "sample_id": "case_007",
+  "edit_type": "object_replace",
+  "prompt_before": "man reading an old paper book",
+  "prompt_after": "man using an old laptop computer",
+  "radius": 8,
+  "ssim_boundary": 0.7139506355977415,
+  "color_diff_boundary": 15.64362621307373,
+  "grad_diff_boundary": 2.8839218616485596,
+  "boundary_score": 18.81359743912455,
+  "ssim_irrelevant": 0.8302871864435871,
+  "mse_irrelevant": 474.9674072265625,
+  "irrelevant_score": 475.13712004011893,
+  "spillover_pattern": "mixed"
+}

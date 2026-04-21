@@ -1,0 +1,15 @@
+{
+  "sample_id": "case_016",
+  "edit_type": "boundary_sensitive",
+  "prompt_before": "photo of librarian wearing no glasses",
+  "prompt_after": "photo of librarian wearing round glasses",
+  "radius": 8,
+  "ssim_boundary": 0.96077476275558,
+  "color_diff_boundary": 4.245879173278809,
+  "grad_diff_boundary": 1.1084561347961426,
+  "boundary_score": 5.393560545319371,
+  "ssim_irrelevant": 0.9394716625262665,
+  "mse_irrelevant": 88.6207275390625,
+  "irrelevant_score": 88.68125587653623,
+  "spillover_pattern": "global_tone"
+}

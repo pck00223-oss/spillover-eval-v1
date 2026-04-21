@@ -1,0 +1,5 @@
+﻿dimension,evidence,observation,interpretation,limitation
+target_region,"success=3; partial=3","target editing succeeds in half of the main cases","target edits are feasible but not consistently stable","small sample size"
+spatial_distribution,"boundary_dominant=4; none=2","visible spillover is mainly near object boundaries","boundary region is the major spillover carrier","no irrelevant-dominant cases in current main set"
+pollution_pattern,"boundary=4; none=2","boundary pattern is the dominant failure mode","local contour instability is the most common artifact","no stable evidence for global_tone or semantic_coupled"
+task_difference,"object_replace boundary_score mean=32.22284 vs boundary_sensitive mean=14.15375; object_replace irrelevant_score mean=338.6691 vs boundary_sensitive mean=156.6085","object_replace shows stronger disturbance than boundary_sensitive","task type may affect spillover strength","observation is preliminary due to limited and imbalanced samples"

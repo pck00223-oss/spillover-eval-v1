@@ -1,0 +1,15 @@
+{
+  "sample_id": "case_009",
+  "edit_type": "boundary_sensitive",
+  "prompt_before": "a fluffy teddy bear",
+  "prompt_after": "a smooth ceramic bear",
+  "radius": 8,
+  "ssim_boundary": 0.5085744666373878,
+  "color_diff_boundary": 14.712389945983887,
+  "grad_diff_boundary": 5.337280750274658,
+  "boundary_score": 20.541096229621157,
+  "ssim_irrelevant": 0.7979708326247529,
+  "mse_irrelevant": 300.0539855957031,
+  "irrelevant_score": 300.2560147630784,
+  "spillover_pattern": "mixed"
+}

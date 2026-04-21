@@ -1,0 +1,9 @@
+{
+  "sample_id": "case_023",
+  "edit_type": "global_context",
+  "benchmark_split": "stress",
+  "prompt_before": "flat green field with no mountain",
+  "prompt_after": "flat green field with snowy mountain",
+  "seed": 2048,
+  "notes": ""
+}

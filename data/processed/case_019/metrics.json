@@ -1,0 +1,15 @@
+{
+  "sample_id": "case_019",
+  "edit_type": "global_context",
+  "prompt_before": "lone tree on clear blue sky",
+  "prompt_after": "lone tree on cloudy blue sky",
+  "radius": 8,
+  "ssim_boundary": 0.9281144399651954,
+  "color_diff_boundary": 9.322883605957031,
+  "grad_diff_boundary": 1.9896345138549805,
+  "boundary_score": 11.384403679846816,
+  "ssim_irrelevant": 0.9593248468916225,
+  "mse_irrelevant": 169.95188903808594,
+  "irrelevant_score": 169.9925641911943,
+  "spillover_pattern": "mixed"
+}

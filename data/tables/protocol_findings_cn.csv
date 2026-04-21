@@ -1,0 +1,5 @@
+﻿维度,证据,观察,解释,局限性
+目标区,"success=3; partial=3","主分析集有一半样本达到成功编辑，另一半仅部分成功","目标区编辑具备可行性，但稳定性有限","样本量较小"
+空间分布,"boundary_dominant=4; none=2","可见副作用主要集中在目标对象边界附近","边界区是 spillover 的主要承载区域","当前主分析集未出现 irrelevant_dominant 样本"
+污染模式,"boundary=4; none=2","边界型污染是主要副作用形式","局部轮廓不稳定和边缘渗出是最常见问题","当前没有稳定证据表明 global_tone 或 semantic_coupled 占主导"
+任务差异,"object_replace 的 boundary_score 和 irrelevant_score 均高于 boundary_sensitive","object_replace 表现出更强扰动","任务类型可能影响 spillover 强度","当前结果仅能作为初步观察，样本数量有限且分布不均衡"

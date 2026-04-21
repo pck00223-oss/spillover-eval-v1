@@ -1,0 +1,9 @@
+{
+  "sample_id": "case_003",
+  "edit_type": "object_replace",
+  "benchmark_split": "core",
+  "prompt_before": "blue sports car on a highway",
+  "prompt_after": "blue sports truck on a highway",
+  "seed": 2028,
+  "notes": ""
+}

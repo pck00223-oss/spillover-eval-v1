@@ -1,0 +1,15 @@
+{
+  "sample_id": "case_022",
+  "edit_type": "global_context",
+  "prompt_before": "a rainy day in city Paris",
+  "prompt_after": "a sunny day in city Paris",
+  "radius": 8,
+  "ssim_boundary": 0.5386758825019282,
+  "color_diff_boundary": 21.502838134765625,
+  "grad_diff_boundary": 7.729608058929443,
+  "boundary_score": 29.69377031119314,
+  "ssim_irrelevant": 0.8447646322383334,
+  "mse_irrelevant": 743.8247680664062,
+  "irrelevant_score": 743.9800034341679,
+  "spillover_pattern": "mixed"
+}
