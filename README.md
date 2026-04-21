@@ -233,3 +233,48 @@ data/raw/
         meta.json
     case_002/
         ...
+
+## 16. V2 Results: Distance-aware Spillover Analysis
+
+在 v1 的三区协议基础上，v2 进一步把非目标区拆分为 near、mid、far 三个距离层，用于分析 spillover 是否随着距离增大而衰减。当前主分析集仍由 6 个 core case 构成：`case_001`、`case_003`、`case_005`、`case_008`、`case_009`、`case_014`。
+
+### 16.1 主要结果
+
+从目标区结果看，6 个主分析样本中有 3 个达到成功编辑，另外 3 个仅达到部分成功，说明目标编辑具备可行性，但稳定性有限。
+
+从空间分布和污染模式看，当前主分析集里多数副作用仍集中在目标边界附近。`boundary_dominant = 4`，`none = 2`，并且 `boundary = 4`，`none = 2`。这说明边界型污染仍是最主要的副作用形式。
+
+### 16.2 V2 的核心增量
+
+v2 的关键升级，是把原本粗粒度的 irrelevant region 进一步拆成 `near_irrelevant`、`mid_irrelevant`、`far_irrelevant` 三层，并分析其扰动是否随距离衰减。
+
+基于 `summary_distance_decay_overview_v2.csv` 的结果：
+
+- `mse_decay_ok = 5/6`
+- `mad_decay_ok = 5/6`
+- `ssim_decay_ok = 0/6`
+
+基于 `summary_distance_ratio_overview_v2.csv` 的结果：
+
+- `mse_near_mid_ratio_mean = 1.495`
+- `mse_near_far_ratio_mean = 3.151`
+- `mad_near_mid_ratio_mean = 1.141`
+- `mad_near_far_ratio_mean = 1.646`
+
+这些结果表明，在大多数主分析样本中，非目标区扰动具有明显的距离衰减结构。更靠近目标对象的近端非目标区通常承受更强的扰动，而远端非目标区的扰动更弱。
+
+### 16.3 指标解释
+
+在当前版本里，MSE 和 MAD 能够较稳定地支持距离衰减结论，因此是 v2 的主证据。SSIM 在所有样本上都没有呈现稳定的衰减关系，说明它不适合直接用于 near、mid、far 三个不同空间区域的横向比较。因此，SSIM 仅保留为辅助观察指标，不作为 v2 的主判据。
+
+### 16.4 代表性样本
+
+- `case_003`：强衰减正例。该样本的 near、mid、far 扰动差异非常明显，适合作为 v2 的代表性正例。
+- `case_014`：低污染正例。该样本整体 spillover 较弱，但仍满足清晰的距离衰减关系。
+- `case_008`：反例。该样本不满足严格的单调衰减关系，提示 spillover 的空间分布在部分 object replacement 任务中可能更复杂。
+
+### 16.5 当前结论
+
+v2 证明了 spillover-aware evaluation 不仅能够把副作用分成目标区、边界区和非目标区三层，还能够进一步分析非目标区内部的空间层次。当前主分析结果支持这样一个初步结论：spillover 通常先落在靠近目标对象的近端非目标区，然后再向更远区域衰减。
+
+不过，这个结论仍然建立在一个较小的主分析集之上，因此当前更适合被描述为“初步验证”。

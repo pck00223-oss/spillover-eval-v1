@@ -1,0 +1,4 @@
+﻿sample_id,role,why_selected,expected_use
+case_003,strong_positive,clear and strong distance decay in non-target regions,positive example for v2 distance-decay claim
+case_014,clean_positive,low overall spillover but still shows stable decay,clean example showing low-pollution structured decay
+case_008,counterexample,mid-region disturbance exceeds near-region disturbance,counterexample showing spillover is not always strictly monotonic

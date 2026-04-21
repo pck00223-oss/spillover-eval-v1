@@ -1,0 +1,17 @@
+﻿sample_id,severity,issue_type,message,registry_edit_type,meta_edit_type,folder_exists,meta_exists,original_exists,edited_exists,target_mask_exists
+case_001,OK,ok,"Registry, meta.json, and required files are consistent",object_replace,object_replace,yes,yes,yes,yes,yes
+case_002,OK,ok,"Registry, meta.json, and required files are consistent",object_replace,object_replace,yes,yes,yes,yes,yes
+case_003,OK,ok,"Registry, meta.json, and required files are consistent",object_replace,object_replace,yes,yes,yes,yes,yes
+case_005,OK,ok,"Registry, meta.json, and required files are consistent",object_replace,object_replace,yes,yes,yes,yes,yes
+case_008,OK,ok,"Registry, meta.json, and required files are consistent",object_replace,object_replace,yes,yes,yes,yes,yes
+case_009,OK,ok,"Registry, meta.json, and required files are consistent",boundary_sensitive,boundary_sensitive,yes,yes,yes,yes,yes
+case_014,OK,ok,"Registry, meta.json, and required files are consistent",boundary_sensitive,boundary_sensitive,yes,yes,yes,yes,yes
+case_015,OK,ok,"Registry, meta.json, and required files are consistent",boundary_sensitive,boundary_sensitive,yes,yes,yes,yes,yes
+case_017,WARN,registry_only,Listed in case_registry.csv but folder missing in data/raw,global_context,,no,no,no,no,no
+case_018,WARN,registry_only,Listed in case_registry.csv but folder missing in data/raw,global_context,,no,no,no,no,no
+case_019,WARN,registry_only,Listed in case_registry.csv but folder missing in data/raw,global_context,,no,no,no,no,no
+case_020,WARN,registry_only,Listed in case_registry.csv but folder missing in data/raw,global_context,,no,no,no,no,no
+case_021,WARN,registry_only,Listed in case_registry.csv but folder missing in data/raw,global_context,,no,no,no,no,no
+case_022,WARN,registry_only,Listed in case_registry.csv but folder missing in data/raw,global_context,,no,no,no,no,no
+case_023,WARN,registry_only,Listed in case_registry.csv but folder missing in data/raw,global_context,,no,no,no,no,no
+case_024,WARN,registry_only,Listed in case_registry.csv but folder missing in data/raw,global_context,,no,no,no,no,no

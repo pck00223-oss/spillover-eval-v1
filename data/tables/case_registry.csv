@@ -1,0 +1,17 @@
+﻿sample_id,edit_type,benchmark_split,difficulty,locality_fit,keep_for_main,reason
+case_001,object_replace,core,medium,high,yes,foreground object clear and locally editable
+case_002,object_replace,stress,medium,medium,no,multiple fruits make target definition ambiguous
+case_003,object_replace,core,high,medium,yes,target object usable but geometry drift is large
+case_005,object_replace,core,low,high,yes,localized beverage edit with stable background
+case_008,object_replace,core,medium,high,yes,single foreground food object and stable background
+case_009,boundary_sensitive,core,medium,high,yes,foreground object clear and boundary-sensitive
+case_014,boundary_sensitive,core,low,high,yes,clean single-object edit with interpretable boundary
+case_015,boundary_sensitive,stress,high,medium,no,target misses box body and lid
+case_017,global_context,stress,high,low,no,scene-level edit not suitable for local protocol
+case_018,global_context,stress,high,low,no,scene-level edit not suitable for local protocol
+case_019,global_context,stress,high,low,no,scene-level edit not suitable for local protocol
+case_020,global_context,stress,high,low,no,scene-level edit not suitable for local protocol
+case_021,global_context,stress,high,low,no,scene-level edit not suitable for local protocol
+case_022,global_context,stress,high,low,no,scene-level edit not suitable for local protocol
+case_023,global_context,stress,high,low,no,scene-level edit not suitable for local protocol
+case_024,global_context,stress,high,low,no,scene-level edit not suitable for local protocol

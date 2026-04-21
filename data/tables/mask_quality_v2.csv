@@ -1,0 +1,9 @@
+﻿sample_id,mask_source,mask_quality,boundary_valid,keep_for_main,reject_reason,notes
+case_001,object_segmentation,good,yes,yes,,target covers full foreground object well
+case_002,object_segmentation,questionable,no,no,multi_object_ambiguity,multiple fruits make target definition ambiguous
+case_003,object_segmentation,questionable,yes,yes,,object region is usable but geometry shift is large
+case_005,object_segmentation,good,yes,yes,,cup region is mostly well covered
+case_008,object_segmentation,good,yes,yes,,food object region is usable
+case_009,object_segmentation,good,yes,yes,,bear body is mostly well covered
+case_014,object_segmentation,good,yes,yes,,knife region is clean and well isolated
+case_015,object_segmentation,bad,no,no,mask_fragmented,target misses the box body and lid

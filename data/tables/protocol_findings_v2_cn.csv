@@ -1,0 +1,7 @@
+﻿维度,证据,观察,解释,局限性
+目标区,"success=3; partial=3","6个主分析样本中有3个成功编辑，3个部分成功","目标区编辑通常能够命中目标对象，但稳定性仍有限","主分析集样本量较小"
+空间分布,"boundary_dominant=4; none=2","多数可见副作用集中在目标对象边界附近","边界区是 spillover 的主要承载区域","当前主分析集未出现 irrelevant_dominant 主导样本"
+污染模式,"boundary=4; none=2","边界型污染是主分析集中的主要副作用形式","局部轮廓不稳定、边缘渗出和边界过渡异常是最常见问题","当前尚无充分证据表明 global_tone 或 semantic_coupled 占主导"
+距离衰减,"mse_decay_ok=5/6; mad_decay_ok=5/6; mse_near_far_ratio_mean=3.151; mad_near_far_ratio_mean=1.646","大多数样本在非目标区内部呈现 near >= mid >= far 的扰动衰减关系","spillover 通常先落在近端非目标区，再向更远区域减弱，v2 距离分桶具有解释力","仍存在反例 case_008，且样本规模有限"
+指标可靠性,"ssim_decay_ok=0/6","SSIM 未呈现稳定衰减趋势","跨 near/mid/far 不同空间区域直接比较 SSIM 不够稳，v2 主证据应以 MSE/MAD 为主","SSIM 更适合作为辅助观察而非主判据"
+任务差异,"object_replace 在 boundary 和 irrelevant 扰动上整体更强；boundary_sensitive 相对更稳","不同任务类型表现出不同 spillover 强度","任务类型可能影响副作用强度与空间扩散方式","当前结果只能视为初步观察，不能当作强统计结论"

@@ -1,0 +1,4 @@
+﻿metric,true_count,total,ratio,use_as_main_evidence
+mse_decay_ok,5,6,0.8333333333333334,yes
+mad_decay_ok,5,6,0.8333333333333334,yes
+ssim_decay_ok,0,6,0.0,no
